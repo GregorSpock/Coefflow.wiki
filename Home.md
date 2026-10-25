@@ -11,6 +11,7 @@ This wiki documents every module: the **core modules** that are always loaded, a
 - **[[Add-ons]]**: what a pack is, how to load and remove one, and the full list of add-on modules.
 - **[[Using a Module]]**: the parts every module page refers to (ports, roles, the Set box, Show buttons).
 - **[[Writing an Add-on]]**: how to build your own pack.
+- **[[Reporting Bugs]]**: found a problem? How to report it on the Issues tab.
 
 ## Core modules
 
