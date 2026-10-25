@@ -6,6 +6,7 @@ This wiki documents every module: the **core modules** that are always loaded, a
 
 ## Start here
 
+- **[[Building Your First Workflow]]**: new to Econometryx? A ten-minute, step-by-step guide from an empty canvas to a saved regression.
 - **[[Core Modules]]**: every built-in module, with a page each, and common workflows.
 - **[[Add-ons]]**: what a pack is, how to load and remove one, and the full list of add-on modules.
 - **[[Using a Module]]**: the parts every module page refers to (ports, roles, the Set box, Show buttons).
