@@ -1,6 +1,7 @@
 **[[Home]]**
 
 **Getting started**
+- [[Building Your First Workflow]]
 - [[Core Modules]]
 - [[Add-ons]]
 - [[Using a Module]]
