@@ -17,7 +17,7 @@ Core modules are always loaded and can't be removed. Each has its own page.
 | [[Auto OLS]] | Base Reg. | 1 | 2 | OLS that picks the controls by adjusted R squared |
 | [[Logit]] | Base Reg. | 1 | 2 | Logistic regression for a 0/1 outcome |
 | [[Probit]] | Base Reg. | 1 | 2 | Probit regression for a 0/1 outcome |
-| [[Durbin-Watson]] | Time Series | 1 | 1 | Test residuals for autocorrelation *(placeholder)* |
+| [[Durbin-Watson]] | Time Series | 1 | 1 | Test residuals for autocorrelation, per series and pooled for panels |
 | [[Forecast]] | Time Series | 2 | 1 | Apply a fitted model to new data, and score it |
 | [[ARIMAX]] | Time Series | 1 | 2 | Regression with ARIMA(p, d, q) errors |
 | [[Auto ARIMAX]] | Time Series | 1 | 3 | Search ARIMA orders by AIC or BIC |
@@ -27,7 +27,7 @@ Core modules are always loaded and can't be removed. Each has its own page.
 | [[Random Effects]] | Cross Sect. | 1 | 2 | Panel regression with random entity effects |
 | [[Hausman]] | Cross Sect. | 2 | 1 | Choose between fixed and random effects |
 | [[Scatter]] | Graph | 1 | 0 | Scatter plot with a Breusch-Pagan note |
-| [[Bar Chart]] | Graph | 1 | 0 | Bar chart by category *(placeholder)* |
+| [[Bar Chart]] | Graph | 1 | 0 | Mean, sum, median or count of a value by category |
 
 ## Common workflows
 
