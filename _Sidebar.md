@@ -74,4 +74,5 @@
 - [Reg Table](Tables#reg-table)
 
 **Contributing**
+- [[Reporting Bugs]]
 - [[Module Page Template]]
