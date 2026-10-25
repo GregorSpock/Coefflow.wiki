@@ -14,7 +14,7 @@ On the start screen, click **Start**. Leave **Load all modules: On**: every modu
 
 ## 2. Find your way around
 
-![The Econometryx screen: toolbar, workflows strip, canvas, panel and zoom buttons](images/screen-layout.svg)
+<img width="1000" height="600" alt="The Econometryx screen: toolbar, workflows strip, canvas, panel and zoom buttons" src="https://github.com/user-attachments/assets/50aab429-e5ec-4365-b97e-00ecec34cdd1" />
 
 | Part | What it does |
 |---|---|
@@ -41,7 +41,7 @@ With no file chosen, Input Data uses the built-in sample: 600 rows of UK regions
 
 ## 5. Connect them
 
-![Drag from an output port to an input port](images/connect-modules.svg)
+<img width="760" height="260" alt="Drag from an output port to an input port" src="https://github.com/user-attachments/assets/097a6f8e-7017-4bf0-957c-b9b75bc73afb" />
 
 Outputs are the dots on the **right** of a module, inputs the dots on the **left**.
 
@@ -56,7 +56,7 @@ A line now joins them. OLS has two outputs: **Out 1**, the coefficient table, an
 
 Click **Run** at the top right.
 
-![Border colours: light blue not run, green ran, red failed](images/node-status.svg)
+<img width="760" height="200" alt="Border colours: light blue not run, green ran, red failed" src="https://github.com/user-attachments/assets/92f5b51e-4f3b-40b7-af59-c6963d7c600b" />
 
 Each module's border shows how it went:
 
@@ -69,7 +69,7 @@ This first run also tells OLS which fields arrive from Input Data, so its panel 
 
 Click **OLS** (a click, not a drag) to open its panel.
 
-![The OLS panel with Y, X and C chosen and Robust on](images/ols-panel.svg)
+<img width="560" height="520" alt="The OLS panel with Y, X and C chosen and Robust on" src="https://github.com/user-attachments/assets/e160925b-9567-4931-a190-4758ada15eeb" />
 
 Each field has a row of role buttons. Click a letter to give the field that role, and click it again to clear it:
 
@@ -102,7 +102,7 @@ Then one row per term:
 
 ## 9. Save the results and look at the residuals
 
-![The finished workflow: Input Data to OLS, with Out 1 to Output Data and Out 2 to Scatter](images/first-workflow.svg)
+<img width="860" height="280" alt="The finished workflow: Input Data to OLS, with Out 1 to Output Data and Out 2 to Scatter" src="https://github.com/user-attachments/assets/94721230-4ecb-48f3-a7eb-2d9e9719a400" />
 
 **Save the coefficients:**
 
@@ -134,7 +134,7 @@ Click **File > Save** (or press **Ctrl+S**) and choose where to save it. Workflo
 
 Once the basics feel natural, grow the workflow. This one makes a new field, holds back a fifth of the rows, and checks how well the model predicts them:
 
-![Input Data to Gen to Split; Split Out 1 to OLS, then OLS and Split Out 2 into Forecast, then Output Data](images/extended-workflow.svg)
+<img width="1120" height="320" alt="Input Data to Gen to Split; Split Out 1 to OLS, then OLS and Split Out 2 into Forecast, then Output Data" src="https://github.com/user-attachments/assets/b9f5773b-1e4c-4ac0-8c32-fcd110b6e00e" />
 
 1. **[[Gen]]** makes `log_house = log(house_price_k)`, a new field to use as a control.
 2. **[[Split]]** with **Share** `80` and **Shuffle** on sends 80% of the rows to Out 1 (training) and the other 20% to Out 2 (test).
@@ -173,9 +173,3 @@ Click the red module: its panel shows **Last run error** and what went wrong. Co
 - **[[Core Modules]]**: every built-in module, with its own page.
 - **[[Using a Module]]**: roles, standard errors and other things module pages refer to.
 - **[[Add-ons]]**: extra modules, from causal inference to journal-style regression tables.
-<img width="760" height="260" alt="connect-modules" src="https://github.com/user-attachments/assets/097a6f8e-7017-4bf0-957c-b9b75bc73afb" />
-<img width="1120" height="320" alt="extended-workflow" src="https://github.com/user-attachments/assets/b9f5773b-1e4c-4ac0-8c32-fcd110b6e00e" />
-<img width="860" height="280" alt="first-workflow" src="https://github.com/user-attachments/assets/94721230-4ecb-48f3-a7eb-2d9e9719a400" />
-<img width="760" height="200" alt="node-status" src="https://github.com/user-attachments/assets/92f5b51e-4f3b-40b7-af59-c6963d7c600b" />
-<img width="560" height="520" alt="ols-panel" src="https://github.com/user-attachments/assets/e160925b-9567-4931-a190-4758ada15eeb" />
-<img width="1000" height="600" alt="screen-layout" src="https://github.com/user-attachments/assets/50aab429-e5ec-4365-b97e-00ecec34cdd1" />
