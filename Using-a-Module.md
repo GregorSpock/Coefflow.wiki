@@ -26,10 +26,12 @@ Model modules list each field of the input with a row of letter buttons. Click a
 | En | Endogenous variable | IV 2SLS |
 | Z | Instrument | IV 2SLS |
 | R | Running variable | RDD |
+| R | Residual column | Durbin-Watson |
 | D | Treatment (0/1) | RDD (fuzzy), DiD (TWFE, Event study) |
-| G | Group: the column naming each series | ARIMAX, Auto ARIMAX, ACF/PACF, ADF |
+| G | Group: the column naming each series | ARIMAX, Auto ARIMAX, ACF/PACF, ADF, Durbin-Watson |
 | G | Treated group (0/1) | DiD (2x2) |
 | P | Post period (0/1) | DiD (2x2) |
+| Cat | Category field | Bar Chart, Pie Chart |
 | E | Entity | Fixed Effects, Random Effects, DiD (TWFE, Event study) |
 | T | Time | Time series modules, Fixed Effects, Random Effects, DiD (TWFE, Event study) |
 
