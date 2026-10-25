@@ -46,7 +46,9 @@ This wiki documents every module: the **core modules** that are always loaded, a
 | Predict for new data or test a model out of sample | [[Split]] + [[Forecast]] |
 | Model a time series | [[ADF]], [ACF/PACF](ACF-PACF), [[ARIMAX]], [[Auto ARIMAX]] |
 | Model panel data | [[Fixed Effects]], [[Random Effects]], [[Hausman]] |
+| Check residuals for autocorrelation | [[Durbin-Watson]], [ACF/PACF](ACF-PACF) |
 | Plot one variable against another | [[Scatter]] |
+| Compare a value across categories | [[Bar Chart]] |
 | Describe every numeric column | [Summary Stats](Descriptives#summary-stats) |
 | See how variables correlate | [Pearson](Descriptives#pearson), or [Ordinal Assoc](Ordered#ordinal-assoc) for an ordered Y |
 | Look at a variable's distribution | [Histogram](Graphs-Plus#histogram), [Box Plot](Graphs-Plus#box-plot) |
