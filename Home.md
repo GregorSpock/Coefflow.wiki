@@ -2,13 +2,25 @@
 
 Econometryx is a visual workflow tool for econometrics: you drop modules onto a canvas, wire their inputs and outputs together, and run the workflow to clean data, fit models and make tables and charts.
 
-This wiki documents every module that comes from an **add-on pack**: the optional bundles of extra modules you load from **Settings > Add-ons**. Core modules (Input Data, OLS, Forecast, ...) are always loaded and are described by the **?** on each module in the app.
+This wiki documents every module: the **core modules** that are always loaded, and the modules from **add-on packs**, the optional bundles you load from **Settings > Add-ons**.
 
 ## Start here
 
+- **[[Core Modules]]**: every built-in module, with a page each, and common workflows.
 - **[[Add-ons]]**: what a pack is, how to load and remove one, and the full list of add-on modules.
 - **[[Using a Module]]**: the parts every module page refers to (ports, roles, the Set box, Show buttons).
 - **[[Writing an Add-on]]**: how to build your own pack.
+
+## Core modules
+
+| Tab | Modules |
+|---|---|
+| Input/Output | [[Input Data]], [[Output Data]] |
+| Clean | [[Join]], [[Split]], [[Filter]], [[Select]], [[Sort]], [[Convert]], [[Gen]] |
+| Base Reg. | [[OLS]], [[Auto OLS]], [[Logit]], [[Probit]] |
+| Time Series | [[Durbin-Watson]], [[Forecast]], [[ARIMAX]], [[Auto ARIMAX]], [ACF/PACF](ACF-PACF), [[ADF]] |
+| Cross Sect. | [[Fixed Effects]], [[Random Effects]], [[Hausman]] |
+| Graph | [[Scatter]], [[Bar Chart]] |
 
 ## Add-on packs
 
@@ -25,6 +37,16 @@ This wiki documents every module that comes from an **add-on pack**: the optiona
 
 | I want to... | Use |
 |---|---|
+| Load or save data | [[Input Data]], [[Output Data]] |
+| Combine, split or subset tables | [[Join]], [[Split]], [[Filter]] |
+| Make new variables, logs, lags or dummies | [[Gen]] |
+| Turn text into numbers or ordered codes | [[Convert]] |
+| Run a linear regression | [[OLS]], or [[Auto OLS]] to pick controls |
+| Model a 0/1 outcome | [[Logit]], [[Probit]] |
+| Predict for new data or test a model out of sample | [[Split]] + [[Forecast]] |
+| Model a time series | [[ADF]], [ACF/PACF](ACF-PACF), [[ARIMAX]], [[Auto ARIMAX]] |
+| Model panel data | [[Fixed Effects]], [[Random Effects]], [[Hausman]] |
+| Plot one variable against another | [[Scatter]] |
 | Describe every numeric column | [Summary Stats](Descriptives#summary-stats) |
 | See how variables correlate | [Pearson](Descriptives#pearson), or [Ordinal Assoc](Ordered#ordinal-assoc) for an ordered Y |
 | Look at a variable's distribution | [Histogram](Graphs-Plus#histogram), [Box Plot](Graphs-Plus#box-plot) |
