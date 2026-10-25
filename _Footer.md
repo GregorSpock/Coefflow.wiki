@@ -1,1 +1,1 @@
-Add-on pages describe pack version 1.0.0 of each pack. Found a mistake? Edit the page, or update the pack's `descriptions.txt` so the in-app **?** help matches.
+Core module pages describe the current version of the app; add-on pages describe pack version 1.0.0 of each pack. Found a mistake? Edit the page, and update the matching `descriptions.txt` (`modules/` for core modules, the pack's folder for add-ons) so the in-app **?** help matches.
