@@ -76,9 +76,9 @@ Then follow [[Building Your First Workflow]], or open one of the [[Sample Workfl
 1. Run `Coefflow.exe --unregister` to remove the Start menu entry (Windows only), and delete any desktop shortcut.
 2. Delete the Coefflow folder. Save anything you want to keep from it first, such as your workflows and outputs.
 
-## Upgrading from Econometryx
+## Upgrading from Coefflow's predecessor
 
-Coefflow was called **Econometryx** before. Workflows saved under the old name (`.ectyx` files) still open and save as before. To give one the new `.confw` extension, use **File > Save As**. The installer also finds an Econometryx copy and replaces its old Start menu shortcuts.
+Workflows saved under the legacy name (`.ectyx` files) still open and save as before. To give one the new `.confw` extension, use **File > Save As**. The installer also finds an older Coefflow copy and replaces its old Start menu shortcuts.
 
 ## Problems?
 

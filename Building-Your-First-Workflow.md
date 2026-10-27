@@ -14,7 +14,7 @@ On the start screen, click **Start**. Leave **Load all modules: On**: every modu
 
 ## 2. Find your way around
 
-<img width="1000" height="600" alt="The Econometryx screen: toolbar, workflows strip, canvas, panel and zoom buttons" src="https://github.com/user-attachments/assets/50aab429-e5ec-4365-b97e-00ecec34cdd1" />
+<img width="1000" height="600" alt="The Coefflow screen: toolbar, workflows strip, canvas, panel and zoom buttons" src="https://github.com/user-attachments/assets/50aab429-e5ec-4365-b97e-00ecec34cdd1" />
 
 | Part | What it does |
 |---|---|
