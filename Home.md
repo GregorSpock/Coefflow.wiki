@@ -1,12 +1,12 @@
-# Econometryx Wiki
+# Coefflow Wiki
 
-Econometryx is a visual workflow tool for econometrics: you drop modules onto a canvas, wire their inputs and outputs together, and run the workflow to clean data, fit models and make tables and charts.
+Coefflow is a visual workflow tool for econometrics: you drop modules onto a canvas, wire their inputs and outputs together, and run the workflow to clean data, fit models and make tables and charts.
 
 This wiki documents every module: the **core modules** that are always loaded, and the modules from **add-on packs**, the optional bundles you load from **Settings > Add-ons**.
 
 ## Start here
 
-- **[[Building Your First Workflow]]**: new to Econometryx? A ten-minute, step-by-step guide from an empty canvas to a saved regression.
+- **[[Building Your First Workflow]]**: new to Coefflow? A ten-minute, step-by-step guide from an empty canvas to a saved regression.
 - **[[Core Modules]]**: every built-in module, with a page each, and common workflows.
 - **[[Add-ons]]**: what a pack is, how to load and remove one, and the full list of add-on modules.
 - **[[Using a Module]]**: the parts every module page refers to (ports, roles, the Set box, Show buttons).
