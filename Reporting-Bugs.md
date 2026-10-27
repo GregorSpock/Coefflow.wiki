@@ -1,6 +1,6 @@
 # Reporting Bugs
 
-Found something that doesn't work? Report it on the project's **[Issues](https://github.com/GregorSpock/Econometryx/issues)** tab. A good report gets fixed much faster, and this page shows what to include.
+Found something that doesn't work? Report it on the project's **[Issues](https://github.com/GregorSpock/Coefflow/issues)** tab. A good report gets fixed much faster, and this page shows what to include.
 
 You need a free GitHub account to open an issue.
 
@@ -17,20 +17,20 @@ Not sure? Report it anyway, and say you're not sure.
 
 ## Before you report
 
-1. **Search the existing issues.** Type a few words into the search box on the [Issues](https://github.com/GregorSpock/Econometryx/issues) tab, and clear the `is:open` filter to include closed ones. If someone has already reported it, add a comment with anything new, or a 👍 reaction, instead of opening a new issue.
-2. **Check you're on the latest release.** The bug may already be fixed. See the [Releases](https://github.com/GregorSpock/Econometryx/releases) page.
+1. **Search the existing issues.** Type a few words into the search box on the [Issues](https://github.com/GregorSpock/Coefflow/issues) tab, and clear the `is:open` filter to include closed ones. If someone has already reported it, add a comment with anything new, or a 👍 reaction, instead of opening a new issue.
+2. **Check you're on the latest release.** The bug may already be fixed. See the [Releases](https://github.com/GregorSpock/Coefflow/releases) page.
 3. **Try to make it happen again.** A bug you can repeat step by step is one that can be fixed.
 
 ## Find the error message
 
-Econometryx tells you what went wrong in two places:
+Coefflow tells you what went wrong in two places:
 
 - **On the module:** click the red module. Its panel shows **Last run error** with the message.
 - **In the terminal:** if you started the app with `python main.py`, every failed module prints a line like `OLS (#3): Choose a dependent variable`, and a crash prints a *traceback*: a block of lines ending in an error. Copy **all** of it.
 
 ## Open the issue
 
-1. Go to the **[Issues](https://github.com/GregorSpock/Econometryx/issues)** tab and click **New issue**.
+1. Go to the **[Issues](https://github.com/GregorSpock/Coefflow/issues)** tab and click **New issue**.
 2. Give it a short, specific **title**:
    - Good: *Forecast crashes when the new data has a text field the model never saw*
    - Not so good: *Forecast broken*
@@ -62,7 +62,7 @@ Paste the Last run error and/or the full terminal output here
 e.g. OLS, Forecast. For add-on modules, give the pack and its version too (Settings > Add-ons), e.g. Causal 1.0.0
 
 **My setup**
-- Econometryx version: (release tag, e.g. v0.1.0, or "downloaded on <date>")
+- Coefflow version: (release tag, e.g. v0.1.0, or "downloaded on <date>")
 - Operating system: (e.g. Windows 11, macOS 14, Ubuntu 24.04)
 - Python version: (run `python --version`)
 - Theme: (Normal, Retro or Y2K)
@@ -75,7 +75,7 @@ Screenshots, a workflow file, a small example of the data...
 
 | Detail | Where to find it |
 |---|---|
-| Econometryx version | The release you downloaded from the Releases page. If you cloned the code, run `git log -1 --oneline` and paste the result |
+| Coefflow version | The release you downloaded from the Releases page. If you cloned the code, run `git log -1 --oneline` and paste the result |
 | Add-on pack versions | **Settings > Add-ons**: the version is under each pack's name |
 | Python version | Run `python --version` in a terminal |
 | Package versions | For bugs in a model's numbers, run `pip show pandas statsmodels scipy pygame` and paste the `Name` and `Version` lines |
