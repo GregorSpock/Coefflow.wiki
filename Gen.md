@@ -16,11 +16,14 @@ Makes new fields from the ones you have, one line of Python each, such as `gdp_p
 | Setting | Options |
 |---|---|
 | **+** | Add a line |
+| **Clear** | Remove every line |
 | Edit (per line) | Open the line to type it or build it with buttons |
 | ^ / v (per line) | Move the line up or down |
 | X (per line) | Remove the line |
 | Code box (in Edit) | The line, `name = expression` |
 | Delete / Clear / Back (in Edit) | Remove the line, empty it, or return |
+
+The lines sit in their own **Lines** section, five rows tall. The mouse wheel scrolls through them, and **Shift** + wheel (or a sideways swipe) slides long lines along so you can read them in full. The box beside the **Lines** heading hides the section to give the preview more room, and stays that way for every Gen panel until you show it again.
 
 In Edit, operator, function and field-name buttons go in at the cursor. A function wraps the field just before the cursor, so clicking `rgdpe` then `log()` writes `log(rgdpe)`.
 

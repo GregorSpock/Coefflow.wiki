@@ -4,7 +4,7 @@ This guide takes you from an empty canvas to a working regression, its saved res
 
 **The question:** across UK regions, does faster GDP growth go with lower unemployment, once inflation and the bank rate are taken into account?
 
-The pictures use the **Normal** theme. Pick it with the theme button at the bottom of the start screen, or later with **Settings > Theme**.
+The pictures were taken in the old **Normal** theme, which **Dark** has replaced and looks closest to. Pick it with the theme button at the bottom of the start screen, or later with **Settings > Theme**.
 
 Want to see the finished result first? Open sample workflow **01** (see [[Sample Workflows]]): it's the workflow this guide builds.
 
@@ -26,7 +26,7 @@ On the start screen, click **Start**. Leave **Load all modules: On**: every modu
 | Part | What it does |
 |---|---|
 | **Top row** | Tabs that group the modules (File, Input/Output, Clean, Base Reg., Time Series, Cross Sect., Graph, plus any add-on tabs). **Settings**, **Run** and **Exit** sit on the right |
-| **Second row** | The modules of the open tab. Each has a **?** that shows what it does |
+| **Second row** | The modules of the open tab. It appears when you click a tab and hides again when you click the tab a second time. Each module has a **?** that shows what it does |
 | **Workflows strip** | One small tab per open workflow. The arrow box at the top right of the canvas shows or hides it |
 | **Canvas** | Where you build the workflow. Scroll the mouse wheel to zoom, and drag empty space to move around |
 | **Panel** | Opens on the right when you click a module, with its settings and results. **X** closes it |

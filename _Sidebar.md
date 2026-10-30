@@ -44,6 +44,7 @@
 **Graph**
 - [[Scatter]]
 - [[Bar Chart]]
+- [[Line Chart]]
 
 ---
 

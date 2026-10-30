@@ -9,7 +9,7 @@ Core modules are always loaded and can't be removed. Each has its own page.
 | [[Join]] | Clean | 2 | 1 | Combine two tables on shared key columns |
 | [[Split]] | Clean | 1 | 2 | Split a table by rows (share, count, condition) or by fields |
 | [[Filter]] | Clean | 1 | 1 | Keep rows matching a condition; keep, drop and rename fields |
-| [[Select]] | Clean | 1 | 1 | Keep only the chosen columns *(no panel yet)* |
+| [[Select]] | Clean | 1 | 1 | Keep only the chosen columns, in the order chosen |
 | [[Sort]] | Clean | 1 | 1 | Sort rows by one or more fields |
 | [[Convert]] | Clean | 1 | 1 | Turn text fields into ordered codes or numbers |
 | [[Gen]] | Clean | 1 | 1 | Make new fields with one line of Python each |
@@ -28,6 +28,7 @@ Core modules are always loaded and can't be removed. Each has its own page.
 | [[Hausman]] | Cross Sect. | 2 | 1 | Choose between fixed and random effects |
 | [[Scatter]] | Graph | 1 | 0 | Scatter plot with a Breusch-Pagan note |
 | [[Bar Chart]] | Graph | 1 | 0 | Mean, sum, median or count of a value by category |
+| [[Line Chart]] | Graph | 1 | 0 | Up to six numeric fields as lines against another, e.g. over time |
 
 ## Common workflows
 

@@ -24,7 +24,7 @@ This wiki documents every module: the **core modules** that are always loaded, a
 | Base Reg. | [[OLS]], [[Auto OLS]], [[Logit]], [[Probit]] |
 | Time Series | [[Durbin-Watson]], [[Forecast]], [[ARIMAX]], [[Auto ARIMAX]], [ACF/PACF](ACF-PACF), [[ADF]] |
 | Cross Sect. | [[Fixed Effects]], [[Random Effects]], [[Hausman]] |
-| Graph | [[Scatter]], [[Bar Chart]] |
+| Graph | [[Scatter]], [[Bar Chart]], [[Line Chart]] |
 
 ## Add-on packs
 
@@ -42,7 +42,7 @@ This wiki documents every module: the **core modules** that are always loaded, a
 | I want to... | Use |
 |---|---|
 | Load or save data | [[Input Data]], [[Output Data]] |
-| Combine, split or subset tables | [[Join]], [[Split]], [[Filter]] |
+| Combine, split or subset tables | [[Join]], [[Split]], [[Filter]], [[Select]] |
 | Make new variables, logs, lags or dummies | [[Gen]] |
 | Turn text into numbers or ordered codes | [[Convert]] |
 | Run a linear regression | [[OLS]], or [[Auto OLS]] to pick controls |
@@ -53,6 +53,7 @@ This wiki documents every module: the **core modules** that are always loaded, a
 | Check residuals for autocorrelation | [[Durbin-Watson]], [ACF/PACF](ACF-PACF) |
 | Plot one variable against another | [[Scatter]] |
 | Compare a value across categories | [[Bar Chart]] |
+| Plot variables over time | [[Line Chart]] |
 | Describe every numeric column | [Summary Stats](Descriptives#summary-stats) |
 | See how variables correlate | [Pearson](Descriptives#pearson), or [Ordinal Assoc](Ordered#ordinal-assoc) for an ordered Y |
 | Look at a variable's distribution | [Histogram](Graphs-Plus#histogram), [Box Plot](Graphs-Plus#box-plot) |
