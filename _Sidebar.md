@@ -4,14 +4,18 @@
 - [[Installing Coefflow]]
 - [[Building Your First Workflow]]
 - [[Sample Workflows]]
+- [[Using a Module]]
 - [[Core Modules]]
 - [[Add-ons]]
-- [[Using a Module]]
+- [[Command Line]]
 - [[Writing an Add-on]]
+- [[Whats New]]
 
 **Input/Output**
 - [[Input Data]]
 - [[Output Data]]
+- [[Database]]
+- [[Online Data]]
 
 **Clean**
 - [[Join]]
@@ -21,12 +25,23 @@
 - [[Sort]]
 - [[Convert]]
 - [[Gen]]
+- [[Group By]]
+- [[Pivot]]
+- [[Concat]]
+- [[Missing Values]]
+- [[Dates]]
 
 **Base Reg.**
 - [[OLS]]
 - [[Auto OLS]]
 - [[Logit]]
 - [[Probit]]
+
+**More Reg.**
+- [[Count]]
+- [[Tobit]]
+- [[Heckman]]
+- [[Quantile Reg]]
 
 **Time Series**
 - [[Durbin-Watson]]
@@ -35,11 +50,22 @@
 - [[Auto ARIMAX]]
 - [ACF/PACF](ACF-PACF)
 - [[ADF]]
+- [[VAR]]
+- [[VECM]]
+- [[Cointegration]]
+- [[GARCH]]
+- [[TS Filter]]
 
 **Cross Sect.**
 - [[Fixed Effects]]
 - [[Random Effects]]
 - [[Hausman]]
+- [[Dynamic Panel]]
+
+**Tests**
+- [[Diagnostics]]
+- [[Wald Test]]
+- [[Bootstrap]]
 
 **Graph**
 - [[Scatter]]
@@ -72,6 +98,21 @@
 - [Brant Test](Ordered#brant-test)
 - [Lipsitz Test](Ordered#lipsitz-test)
 - [Ordinal Assoc](Ordered#ordinal-assoc)
+
+**Add-on: [[Psych]]**
+- [T-Test](Psych#t-test)
+- [ANOVA](Psych#anova)
+- [RM ANOVA](Psych#rm-anova)
+- [Post Hoc](Psych#post-hoc)
+- [Rank Tests](Psych#rank-tests)
+- [Crosstab](Psych#crosstab)
+- [Correlations](Psych#correlations)
+- [Normality](Psych#normality)
+- [Cronbach Alpha](Psych#cronbach-alpha)
+- [Scale Score](Psych#scale-score)
+- [EFA](Psych#efa)
+- [Mediation](Psych#mediation)
+- [Means Plot](Psych#means-plot)
 
 **Add-on: [[Tables]]**
 - [Reg Table](Tables#reg-table)

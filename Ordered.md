@@ -1,6 +1,6 @@
 # Ordered
 
-**Pack:** Ordered · **Version:** 1.0.0 · **Toolbar tab:** Ordered
+**Pack:** Ordered · **Version:** 0.1.0 · **Toolbar tab:** Ordered
 
 Models and tests for **ordered outcomes**: categories that have an order but no meaningful gaps between them, such as a 1-5 rating or low / medium / high coded 1 / 2 / 3.
 

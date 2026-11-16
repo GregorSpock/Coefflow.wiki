@@ -1,6 +1,6 @@
 # Distributions
 
-**Pack:** Distributions · **Version:** 1.0.0 · **Toolbar tabs:** Continuous, Discrete
+**Pack:** Distributions · **Version:** 0.1.0 · **Toolbar tabs:** Continuous, Discrete
 
 Fifteen probability distributions. Each gives probabilities and quantiles, a table of the distribution, or random draws from it. They have **no inputs**: drop one on the canvas, type its settings, and use its output like any other table.
 

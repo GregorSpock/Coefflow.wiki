@@ -1,6 +1,6 @@
 # Causal
 
-**Pack:** Causal · **Version:** 1.0.0 · **Toolbar tab:** Causal
+**Pack:** Causal · **Version:** 0.1.0 · **Toolbar tab:** Causal
 
 Research designs for estimating causal effects: instrumental variables, regression discontinuity and difference in differences. The pack's `sample_data/` folder has a table to try each module on.
 

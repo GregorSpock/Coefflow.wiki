@@ -10,7 +10,7 @@ The facts for each section are in the pack's code:
 |---|---|
 | Version, tab | `pack.py`, `version.txt` |
 | Summary | `descriptions.txt` (first paragraph) |
-| Ports | `INPUT_SPECS`, `OUTPUT_SPECS` in `module.py` |
+| Ports | `INPUT_SPECS`, `OUTPUT_SPECS` in `module.py`, and `INPUT_TYPES`, `OUTPUT_TYPES` for which are model ports |
 | Settings | `on_click` and the `settings.get(...)` defaults in `module.py` |
 
 ---

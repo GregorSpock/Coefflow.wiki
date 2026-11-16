@@ -8,7 +8,7 @@ Applies a fitted model's coefficients to new data.
 
 | Port | Name | Contents |
 |---|---|---|
-| In 1 | Coefficients | Out 1 of [[OLS]], [[Auto OLS]], [[Logit]], [[Probit]], [[ARIMAX]], [[Auto ARIMAX]], [[Fixed Effects]], [[Random Effects]], or [Ologit / Oprobit](Ordered) from the Ordered add-on |
+| In 1 | Coefficients *(model port)* | Out 1 of [[OLS]], [[Auto OLS]], [[Logit]], [[Probit]], [[Count]], [[Tobit]], [[Quantile Reg]], [[ARIMAX]], [[Auto ARIMAX]], [[Fixed Effects]], [[Random Effects]], or [Ologit / Oprobit](Ordered) from the Ordered add-on. A coefficient table that was saved and loaded again works too, except for ARIMAX |
 | In 2 | New data | A table with the fields the model was fitted on, other than Y. For ARIMAX, one row per future period. If it has Y too, the forecasts are scored against it |
 | Out 1 | Forecast | The new data plus the forecast columns below, and `error` if Y is in the new data |
 
@@ -16,7 +16,7 @@ Applies a fitted model's coefficients to new data.
 
 | Setting | Options | Default |
 |---|---|---|
-| Model | Auto-detect / OLS / Logit / Probit / Ologit / Oprobit / ARIMAX (click to step) | Auto-detect |
+| Model | Auto-detect / Linear (OLS) / Logit / Probit / Ordered logit / Ordered probit / ARIMAX / Count (Poisson or negative binomial) / Tobit / Quantile regression (click to step) | Auto-detect |
 | Interval | 80% / 90% / 95% / 99% (click to step): the width of the prediction intervals | 95% |
 
 Forecast works out which kind of model made the coefficients by itself, and the panel says which. Use **Model** to choose by hand.
@@ -26,6 +26,9 @@ Forecast works out which kind of model made the coefficients by itself, and the 
 | Model | Columns added |
 |---|---|
 | Linear (OLS, Auto OLS, panel models) | `forecast`, `lower`, `upper` |
+| Count | The expected count, allowing for exposure and excess zeros |
+| Tobit | The expected observed value given its limits, and `xb`, the latent value |
+| Quantile Reg | The chosen quantile of Y (the first one typed in the module) |
 | Logit, Probit | `probability` (that Y is 1), `predicted` (0/1) |
 | Ologit, Oprobit | `prob_1`, `prob_2`, ... and `predicted` (the most likely category) |
 | ARIMAX | `forecast`, `lower`, `upper` for each future period |
@@ -48,7 +51,8 @@ Sample workflow 06 in [[Sample Workflows]] fits on 1995 to 2019 and forecasts 20
 - Text fields in the new data must hold categories the model saw. Rows with missing values, or an unseen category, get no forecast.
 - A saved and reloaded coefficient table works for every model except ARIMAX.
 - Panel models predict for an average entity.
+- [[GARCH]] models aren't taken: GARCH's own Out 3 forecasts volatility. [[VAR]] and [[VECM]] give their impulse responses instead.
 
 ## See also
 
-[[Split]] · [[OLS]] · [[ARIMAX]]
+[[Split]] · [[OLS]] · [[ARIMAX]] · [[Count]] · [[Tobit]] · [[Quantile Reg]]

@@ -1,1 +1,1 @@
-Coefflow is licensed under the [AGPLv3 with an add-on exception](https://github.com/GregorSpock/Coefflow/blob/main/LICENSE). Core module pages describe the current version of the app; add-on pages describe pack version 1.0.0 of each pack. Found a mistake? [Report it](Reporting-Bugs).
+Coefflow is licensed under the [AGPLv3 with an add-on exception](https://github.com/GregorSpock/Coefflow/blob/main/LICENSE). These pages describe Coefflow v0.3.0 and the add-on packs that come with it. Found a mistake? [Report it](Reporting-Bugs).

@@ -62,14 +62,14 @@ Paste the Last run error and/or the full terminal output here
 ```
 
 **Module(s) involved**
-e.g. OLS, Forecast. For add-on modules, give the pack and its version too (Settings > Add-ons), e.g. Causal 1.0.0
+e.g. OLS, Forecast. For add-on modules, give the pack and its version too (Settings > Add-ons), e.g. Causal 0.1.0
 
 **My setup**
-- Coefflow version: (run `git log -1 --oneline` in the Coefflow folder, or the date you downloaded it)
+- Coefflow version: (bottom left of the start screen, or run `python main.py --version`)
 - How I start it: (Coefflow.exe / Start menu / python main.py)
 - Operating system: (e.g. Windows 11, macOS 14, Ubuntu 24.04)
 - Python version: (run `python --version`)
-- Theme: (Normal, Retro or Y2K)
+- Theme: (Retro, Dark or Light)
 
 **Anything else**
 Screenshots, a workflow file, a small example of the data...
@@ -79,10 +79,10 @@ Screenshots, a workflow file, a small example of the data...
 
 | Detail | Where to find it |
 |---|---|
-| Coefflow version | If you installed with `CoefflowInstaller.exe` or git, run `git log -1 --oneline` in the Coefflow folder and paste the result. For a ZIP download, give the date you downloaded it |
+| Coefflow version | The bottom-left corner of the start screen, or `python main.py --version`. If you installed with `CoefflowInstaller.exe` or git, `git log -1 --oneline` in the Coefflow folder pins it down exactly |
 | Add-on pack versions | **Settings > Add-ons**: the version is under each pack's name |
 | Python version | Run `python --version` in a terminal |
-| Package versions | For bugs in a model's numbers, run `pip show pandas statsmodels scipy pygame` and paste the `Name` and `Version` lines |
+| Package versions | For bugs in a model's numbers, run `pip show pandas statsmodels scipy PySide6` and paste the `Name` and `Version` lines |
 
 ## Attachments
 
@@ -121,7 +121,8 @@ These are already known, so you don't need to report them:
 | Module | Issue | Workaround |
 |---|---|---|
 | [[Filter]] | No box to type a row condition yet | Use [[Split]] with **Rows to Out 1: Condition** and take Out 1 |
-| [[Select]] | No settings panel yet, so a Select you place yourself passes data through unchanged | Use **Keep / Drop** in [[Filter]] or [[Input Data]] |
+| [[Bootstrap]] | **Stop** doesn't interrupt it part way through its draws | Use fewer draws while trying things out |
+| [[Database]] | A field or table named after a blocked word, such as `update`, is refused | Write the name in quotes: `"update"` |
 
 ## See also
 

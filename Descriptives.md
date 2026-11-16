@@ -1,6 +1,6 @@
 # Descriptives
 
-**Pack:** Descriptives · **Version:** 1.0.0 · **Toolbar tab:** Describe
+**Pack:** Descriptives · **Version:** 0.1.0 · **Toolbar tab:** Describe
 
 Quick descriptions of a table. Neither module has settings: connect a table, run the workflow, and click the module to see the result.
 

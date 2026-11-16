@@ -10,13 +10,13 @@ Open **Settings > Add-ons**.
 
 - **Add pack...**: choose the pack's folder anywhere on your computer (unzip it first if it came as a `.zip`). The folder is copied into Coefflow's `addons/` folder, so the original can be moved or deleted afterwards. If a pack with the same folder name is already loaded you are asked whether to replace it. Its modules are checked as it's added, and any that fail are listed.
 - **Remove** a pack: its copy in `addons/` is deleted and its modules leave the toolbar. Its modules already on the canvas keep working until the workflow is opened again; after that, workflows using them need the pack again to run.
-- Each pack shows its name, version and a one-line description.
+- Each pack is listed with its name and version.
 
 Every pack in `addons/` is loaded when the app starts and again whenever one is added or removed. Its modules are imported when they're first needed: on the start screen's loading bar with **Load all modules** on, or when you first place one. If a pack or one of its modules fails to load, a message lists the problem and the rest still load.
 
-Coefflow comes with six packs already loaded: Causal, Descriptives, Distributions, Graphs+, Ordered and Tables. They are part of Coefflow's download, so updating Coefflow keeps them up to date too. Packs you add yourself are never touched by an update.
+Coefflow comes with seven packs already loaded: Causal, Descriptives, Distributions, Graphs+, Ordered, Psych and Tables. They are part of Coefflow's download, so updating Coefflow keeps them up to date too. Packs you add yourself are never touched by an update.
 
-Removing one of the six deletes it from `addons/`, and Coefflow has no other copy to restore it from. To get it back, download Coefflow again with **Code > Download ZIP**, unzip it somewhere else, and use **Add pack...** on the pack's folder inside that copy's `addons/` folder.
+Removing one of the seven deletes it from `addons/`, and Coefflow has no other copy to restore it from. To get it back, download Coefflow again with **Code > Download ZIP**, unzip it somewhere else, and use **Add pack...** on the pack's folder inside that copy's `addons/` folder.
 
 ## Where the modules appear
 
@@ -54,7 +54,20 @@ Each pack names the toolbar tabs its modules go on. If the tab already exists (f
 | [Brant Test](Ordered#brant-test) | Ordered | Ordered | 1 | 2 | Test of the proportional odds assumption |
 | [Lipsitz Test](Ordered#lipsitz-test) | Ordered | Ordered | 1 | 2 | Goodness of fit for an ordered model |
 | [Ordinal Assoc](Ordered#ordinal-assoc) | Ordered | Ordered | 1 | 1 | Gamma, tau-b, Somers' D and Spearman's rho |
-| [Reg Table](Tables#reg-table) | Tables | Tables | 1+ | 1 | Regressions side by side, journal style, exported to Excel |
+| [T-Test](Psych#t-test) | Psych | Psych | 1 | 1 | Compare two means: groups, paired or one sample |
+| [ANOVA](Psych#anova) | Psych | Psych | 1 | 2 | Between-subjects ANOVA and ANCOVA with effect sizes |
+| [RM ANOVA](Psych#rm-anova) | Psych | Psych | 1 | 2 | One-way repeated measures ANOVA with sphericity corrections |
+| [Post Hoc](Psych#post-hoc) | Psych | Psych | 1 | 1 | Every pair of groups compared after an ANOVA |
+| [Rank Tests](Psych#rank-tests) | Psych | Psych | 1 | 2 | Mann-Whitney, Kruskal-Wallis, Wilcoxon and Friedman tests |
+| [Crosstab](Psych#crosstab) | Psych | Psych | 1 | 2 | Cross table with chi-square and Cramer's V |
+| [Correlations](Psych#correlations) | Psych | Psych | 1 | 2 | Pearson, Spearman or Kendall, with partial correlations |
+| [Normality](Psych#normality) | Psych | Psych | 1 | 1 | Skewness, kurtosis and Shapiro-Wilk |
+| [Cronbach Alpha](Psych#cronbach-alpha) | Psych | Psych | 1 | 2 | Internal consistency of a scale |
+| [Scale Score](Psych#scale-score) | Psych | Psych | 1 | 1 | Each person's mean or sum on a scale |
+| [EFA](Psych#efa) | Psych | Psych | 1 | 3 | Exploratory factor analysis with parallel analysis |
+| [Mediation](Psych#mediation) | Psych | Psych | 1 | 1 | Indirect effect with a bootstrap interval |
+| [Means Plot](Psych#means-plot) | Psych | Psych | 1 | 1 | Group means with error bars |
+| [Reg Table](Tables#reg-table) | Tables | Tables | 1+ | 1 | Regressions side by side, journal style, exported to Excel or LaTeX |
 
 **1+** means the module grows a new input each time you connect one.
 

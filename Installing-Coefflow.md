@@ -1,12 +1,14 @@
 # Installing Coefflow
 
-Coefflow runs on Windows, macOS and Linux. It needs **Python 3.10 or newer**. On Python 3.14 and above, [pygame-ce](https://pyga.me/) is installed in place of pygame to draw the app, as pygame has no packages for those versions yet.
+Coefflow runs on Windows, macOS and Linux. It needs **Python 3.10 or newer**. The window is drawn with [Qt](https://www.qt.io/), through the PySide6 package, which is installed with the others.
 
 | You're on... | Easiest way |
 |---|---|
 | Windows, and want updates | [CoefflowInstaller.exe](#windows-installer-recommended) |
 | Windows, with a downloaded copy | [Coefflow.exe](#windows-coefflowexe) |
 | macOS or Linux, or you prefer the terminal | [Run from source](#run-from-source-any-system) |
+
+> **v0.3.0:** `CoefflowInstaller.exe` and `Coefflow.exe` have not been updated for this release and have not yet been tried against it. If Coefflow doesn't start after installing or updating with them, [run it from source](#run-from-source-any-system).
 
 ---
 
@@ -58,18 +60,31 @@ Keep `Coefflow.exe` in the same folder as `main.py`. If you move the folder, run
    python main.py
    ```
 
-On Linux you may also need Tk for the file dialogs, e.g. `sudo apt install python3-tk`.
-
 To update a git copy, run `git pull` in the folder, then `pip install -r requirements.txt` again in case the packages changed.
+
+### Optional packages
+
+Everything most people need is in `requirements.txt`. A few things need a package of their own, and the module says so if it is missing:
+
+| For | Install |
+|---|---|
+| [[Database]] servers (PostgreSQL, MySQL...) | `pip install sqlalchemy` and the database's driver, e.g. `psycopg2-binary` |
+| Old Excel `.xls` files | `pip install xlrd` |
+| OpenDocument `.ods` spreadsheets | `pip install odfpy` |
+| Running the tests | `pip install -r requirements-dev.txt` |
 
 ## First start
 
-The start screen has a **Start** and an **Exit** button, a **Load all modules** switch and a theme button. The version of Coefflow you're running is in the bottom-left corner.
+The start screen has a **Start** and an **Exit** button, a **Load all modules** switch and a theme button. The version of Coefflow you're running is in the bottom-left corner. The window opens maximised; **F11** or **Settings > Fullscreen** fills the screen.
 
 - **Load all modules: On** loads every module before the app opens, so nothing pauses the first time you use it. If one fails to load, a message lists it.
 - The theme button switches between **Retro**, **Dark** and **Light**. You can change it later in **Settings > Theme**.
 
 Then follow [[Building Your First Workflow]], or open one of the [[Sample Workflows]].
+
+## Without the window
+
+A saved workflow can be run from a terminal, a script or a scheduler with `python main.py run analysis.confw`. See [[Command Line]].
 
 ## Uninstalling
 
@@ -93,6 +108,7 @@ Workflows saved under the legacy name (`.ectyx` files) still open and save as be
 |---|---|
 | *Windows protected your PC* when opening `Coefflow.exe` or the installer | The files aren't code-signed, so Windows doesn't recognise them yet. Click **More info**, then **Run anyway** |
 | *No suitable Python* (`Coefflow.exe`) | Install Python 3.13 from python.org, ticking **Add python.exe to PATH**, then run Coefflow again. On Python 3.14, [run from source](#run-from-source-any-system) instead |
-| pygame fails to install | Run `pip install -r requirements.txt` rather than installing pygame yourself: it picks pygame or pygame-ce to suit your Python |
-| The file dialogs don't open (Linux) | Install Tk: `sudo apt install python3-tk` |
+| The app doesn't start after updating from v0.2 or earlier | The packages changed in v0.3.0. Run `Coefflow.exe` again so it installs them, or run `pip install -r requirements.txt` |
+| *Could not load the Qt platform plugin "xcb"* (Linux) | Install the libraries Qt needs: `sudo apt install libxcb-cursor0 libxkbcommon-x11-0` |
+| *Opening .sav files needs the pyreadstat package* or similar | Run `pip install -r requirements.txt` again, or install the package the message names |
 | Something else | See [[Reporting Bugs]] |

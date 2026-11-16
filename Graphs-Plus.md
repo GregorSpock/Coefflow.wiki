@@ -1,6 +1,6 @@
 # Graphs Plus
 
-**Pack:** Graphs+ · **Version:** 1.0.0 · **Toolbar tab:** Graph (added after the core charts)
+**Pack:** Graphs+ · **Version:** 0.1.1 · **Toolbar tab:** Graph (added after the core charts)
 
 Extra charts. Each takes one table, draws the chart in its panel, and outputs the numbers behind it so they can be saved or used downstream.
 

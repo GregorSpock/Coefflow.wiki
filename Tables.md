@@ -1,12 +1,12 @@
 # Tables
 
-**Pack:** Tables · **Version:** 1.0.0 · **Toolbar tab:** Tables
+**Pack:** Tables · **Version:** 0.1.0 · **Toolbar tab:** Tables
 
 Publication-style tables made from other modules' results.
 
 | Module | Use it to |
 |---|---|
-| [Reg Table](#reg-table) | Put several regressions side by side, laid out like an economics journal's, and export to Excel |
+| [Reg Table](#reg-table) | Put several regressions side by side, laid out like an economics journal's, and export to Excel or LaTeX |
 
 ---
 
@@ -18,7 +18,7 @@ Puts the coefficient tables (Out 1) of any number of regressions side by side in
 
 | Port | Name | Contents |
 |---|---|---|
-| In 1, In 2, ... | Models | The coefficient table (Out 1) of a regression such as OLS, Logit, Fixed Effects, IV 2SLS or Ologit. In 1 becomes column (1), In 2 column (2), and so on |
+| In 1, In 2, ... | Models *(model port)* | The coefficient table (Out 1) of a regression such as OLS, Logit, Count, Fixed Effects, IV 2SLS or Ologit. In 1 becomes column (1), In 2 column (2), and so on |
 | Out 1 | Table | The table as text: a column per model with each coefficient and its stars above its standard error, then the fit statistics |
 
 **Growing inputs:** Reg Table starts with one empty input. Connect a model to it and a new empty input appears below, so you can keep adding models. Only In 1 is required.
@@ -36,6 +36,7 @@ Puts the coefficient tables (Out 1) of any number of regressions side by side in
 | Controls (C) | **List** each control / **Y/N** fold them into one *Controls: Yes / No* row / **Adv** choose term by term | List |
 | Edit | Rename the title, note, column headings, dependent variables, model names and any row label | defaults |
 | Export | Choose an Excel file to save to | not saved |
+| Export LaTeX | Choose a `.tex` file to save to | not saved |
 
 ### Layout of the table
 
@@ -58,10 +59,12 @@ Click **Edit**, then **Edit** beside an item and type its new name in the box at
 
 Click **Export** to choose where to save the table as an `.xlsx`. It is saved straight away if the workflow has run, and again every time it runs, with journal-style horizontal rules, a serif font (Times New Roman) and the note underneath. Out 1 can also go to **Output Data**.
 
+Click **Export LaTeX** to save it as a `.tex` file instead, or as well: a booktabs table ready to `\input` into a paper, which needs `\usepackage{booktabs}`. Once exported, the file is written again each time the workflow runs.
+
 ### Example
 
 ```
 Input Data ──► OLS ──────────Out 1──► Reg Table In 1  (1)
            ├─► OLS (+ controls) ─Out 1──► Reg Table In 2  (2)
-           └─► IV 2SLS ──────Out 1──► Reg Table In 3  (3) ──► Export to results.xlsx
+           └─► IV 2SLS ──────Out 1──► Reg Table In 3  (3) ──► Export to results.xlsx / results.tex
 ```

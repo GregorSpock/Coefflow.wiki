@@ -4,7 +4,7 @@ This guide takes you from an empty canvas to a working regression, its saved res
 
 **The question:** across UK regions, does faster GDP growth go with lower unemployment, once inflation and the bank rate are taken into account?
 
-The pictures were taken in the old **Normal** theme, which **Dark** has replaced and looks closest to. Pick it with the theme button at the bottom of the start screen, or later with **Settings > Theme**.
+The first and fourth pictures were taken in the **Dark** theme. Pick it with the theme button at the bottom of the start screen, or later with **Settings > Theme**. The smaller diagrams are from an earlier version, so the modules in them look a little different, but the steps are the same.
 
 Want to see the finished result first? Open sample workflow **01** (see [[Sample Workflows]]): it's the workflow this guide builds.
 
@@ -21,25 +21,26 @@ On the start screen, click **Start**. Leave **Load all modules: On**: every modu
 
 ## 2. Find your way around
 
-<img width="1000" height="600" alt="The Coefflow screen: toolbar, workflows strip, canvas, panel and zoom buttons" src="https://github.com/user-attachments/assets/50aab429-e5ec-4365-b97e-00ecec34cdd1" />
+<img width="1000" alt="The Coefflow screen: toolbar, workflows strip, canvas, panel and status bar" src="images/main-screen.png" />
 
 | Part | What it does |
 |---|---|
-| **Top row** | Tabs that group the modules (File, Input/Output, Clean, Base Reg., Time Series, Cross Sect., Graph, plus any add-on tabs). **Settings**, **Run** and **Exit** sit on the right |
+| **Top row** | Tabs that group the modules (File, Input/Output, Clean, Base Reg., More Reg., Time Series, Cross Sect., Tests, Graph, plus any add-on tabs). Scroll the mouse wheel over the row if they don't all fit. **Undo**, **Redo**, **Settings**, **Run** and **Exit** sit on the right |
 | **Second row** | The modules of the open tab. It appears when you click a tab and hides again when you click the tab a second time. Each module has a **?** that shows what it does |
-| **Workflows strip** | One small tab per open workflow. The arrow box at the top right of the canvas shows or hides it |
+| **Workflows strip** | One small tab per open workflow, with an asterisk when it has unsaved changes |
 | **Canvas** | Where you build the workflow. Scroll the mouse wheel to zoom, and drag empty space to move around |
-| **Panel** | Opens on the right when you click a module, with its settings and results. **X** closes it |
-| **+ / -** | Zoom buttons, with the zoom level beside them |
+| **Status bar** | Along the bottom: what the last run did, and messages such as why a line was refused |
+| **Panel** | Opens on the right when you click a module, with its settings and results. Drag its left edge to resize it; **X** or **Esc** closes it |
+| **Fit, - and +** | In the bottom right: fit the whole workflow in the window, and zoom, with the zoom level between them |
 
 A workflow is a set of **modules** joined by **lines**. Data flows along the lines from left to right: each module takes in tables, does one job, and passes tables on.
 
 ## 3. Add the data
 
 1. Click the **Input/Output** tab.
-2. Drag **Input Data** from the second row onto the left of the canvas and let go.
+2. Drag **Input Data** from the second row onto the left of the canvas and let go. (Double-clicking it places it in the middle of the canvas instead.)
 
-With no file chosen, Input Data uses the built-in sample: 600 rows of 20 UK regions by year from 1995 to 2024, with fields such as `region`, `year`, `unemployment`, `gdp_growth`, `inflation` and `bank_rate`. To use your own data later, click the module and choose **Select** to pick a CSV or Excel file.
+With no file chosen, Input Data uses the built-in sample: 600 rows of 20 UK regions by year from 1995 to 2024, with fields such as `region`, `year`, `unemployment`, `gdp_growth`, `inflation` and `bank_rate`. To use your own data later, click the module and choose **Select** to pick a file: CSV, Excel, Stata, SPSS and many more (see [[Input Data]]).
 
 ## 4. Add a regression
 
@@ -57,17 +58,19 @@ Outputs are the dots on the **right** of a module, inputs the dots on the **left
 
 A line now joins them. OLS has two outputs: **Out 1**, the coefficient table, and **Out 2**, the data with fitted values and residuals. The order matters, so open a module's panel to see what each port gives.
 
-**To undo a line:** grab it at the input end and drag it away (or to another input). Lines can't loop back on themselves.
+**To remove a line:** grab it at the input end and drag it away (or to another input), or click the line and press **Delete**. **Ctrl+Z** undoes whatever you did last. Lines can't loop back on themselves.
+
+OLS's top output is drawn in a different colour from the bottom one. It is a **model port**: it carries the fitted model, which modules such as Forecast need (see [[Using a Module]]).
 
 ## 6. Run it once
 
-Click **Run** at the top right.
+Click **Run** at the top right (or press **F5**).
 
 <img width="760" height="200" alt="Border colours: light blue not run, green ran, red failed" src="https://github.com/user-attachments/assets/92f5b51e-4f3b-40b7-af59-c6963d7c600b" />
 
 Each module's border shows how it went:
 
-- **Green:** it ran without problems. Input Data should be green.
+- **Green** (yellow in the Retro theme): it ran without problems. Input Data should be green.
 - **Red:** it failed. OLS will be red, as it doesn't know which variable to explain yet. That's expected.
 
 This first run also tells OLS which fields arrive from Input Data, so its panel can list them.
@@ -76,7 +79,7 @@ This first run also tells OLS which fields arrive from Input Data, so its panel 
 
 Click **OLS** (a click, not a drag) to open its panel.
 
-<img width="560" height="520" alt="The OLS panel with Y, X and C chosen and Robust on" src="https://github.com/user-attachments/assets/e160925b-9567-4931-a190-4758ada15eeb" />
+<img width="620" alt="The OLS panel with Y, X and C chosen and Robust on" src="images/ols-panel.png" />
 
 Each field has a row of role buttons. Click a letter to give the field that role, and click it again to clear it:
 
@@ -88,7 +91,7 @@ Each field has a row of role buttons. Click a letter to give the field that role
 
 Then click **Robust: Off** to switch it **On**. This gives standard errors that stay valid when the spread of the errors isn't constant.
 
-Click **Run** again. OLS turns green and the panel fills with the results.
+Click **Run** again. OLS turns green and the panel fills with the results. Input Data isn't run a second time: nothing about it changed, so its results are kept, and the status bar says so.
 
 ## 8. Read the results
 
@@ -115,7 +118,7 @@ Then one row per term:
 
 1. From **Input/Output**, drag **Output Data** onto the canvas, right of OLS.
 2. Connect OLS's **Out 1** (the top output) to Output Data's input.
-3. Click Output Data. Choose a **Folder**, type a **File name** such as `coefficients`, and leave the type on **CSV** (click it for **XLSX**).
+3. Click Output Data. Choose a **Folder**, type a **File name** such as `coefficients`, and leave the type on **CSV** (click it for Excel, Stata and others).
 
 **Check the residuals:**
 
@@ -157,11 +160,16 @@ The [[Sample Workflows]] go further still, through to time series, panel data an
 |---|---|
 | Move a module | Drag it |
 | Open a module's settings | Click it |
-| Delete a module | Drag it up onto the toolbar and let go. Its lines go with it |
+| Delete a module | Click it and press **Delete**, or right-click > **Delete**. Its lines go with it |
+| Undo / redo | **Ctrl+Z** / **Ctrl+Y** |
+| Select several modules | **Shift** + drag empty space to draw a box round them, or **Ctrl** + click each |
+| Copy / paste / duplicate | **Ctrl+C** / **Ctrl+V** / **Ctrl+D** |
+| Look through a module's whole table | Right-click it > **View data** |
+| Run / run everything again / stop | **F5** / **Shift+F5** / **Esc** |
 | Remove or move a line | Drag it away from its input end |
 | Learn what a module does | Click its **?**, on the toolbar or on the canvas |
 | See what a port takes or gives | Open the module's panel: its ports are listed with what each holds |
-| Zoom | Mouse wheel over the canvas, or **+** / **-** |
+| Zoom | Mouse wheel over the canvas, or **+** / **-**. **Fit** shows the whole workflow |
 | Move around the canvas | Drag empty space |
 | Save / Save as / Open | **Ctrl+S** / **Ctrl+Shift+S** / **Ctrl+O** |
 | New workflow / close workflow | **Ctrl+T** / **Ctrl+W** |
@@ -173,6 +181,7 @@ Click the red module: its panel shows **Last run error** and what went wrong. Co
 
 | Message or symptom | Fix |
 |---|---|
+| A line won't connect | The status bar says why: most often an input that needs a fitted model was offered a plain table |
 | *Missing input* | A required input has no line into it, or the module feeding it failed. Fix the first red module upstream first |
 | *Run the workflow to load the variables* | Click **Run** once so the module learns its input's fields |
 | A number field can't be Y, or turns into lots of dummies | It's stored as text, such as `1,250` or `45%`. Turn it into numbers with **[[Convert]]** (Number) |
@@ -183,7 +192,8 @@ Still stuck? See [[Reporting Bugs]].
 
 ## Next steps
 
-- **[[Sample Workflows]]**: eight ready-made workflows, from cleaning data to a full project.
+- **[[Sample Workflows]]**: ten ready-made workflows, from cleaning data to a full project.
 - **[[Core Modules]]**: every built-in module, with its own page.
-- **[[Using a Module]]**: roles, standard errors and other things module pages refer to.
+- **[[Using a Module]]**: the canvas, running, ports, roles, viewing data and other things module pages refer to.
+- **[[Command Line]]**: run a saved workflow without the window.
 - **[[Add-ons]]**: extra modules, from causal inference to journal-style regression tables.
