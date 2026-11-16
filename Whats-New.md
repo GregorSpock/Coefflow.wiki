@@ -1,12 +1,25 @@
 # What's New
 
+## v0.3.1
+
+New Windows launchers for v0.3: `Coefflow.exe` and `CoefflowInstaller.exe`. Nothing else in the app has changed.
+
+- **`Coefflow.exe` starts a fresh install again.** The v0.3.0 launcher was still the v0.2.0 one, which looked for a package Coefflow no longer uses, so on a computer that had never had Coefflow it could not get past installing the packages.
+- **It says why if Coefflow can't open.** If the app closes as soon as it starts, the launcher shows the error and what to try, rather than nothing appearing.
+- **It says what it is downloading.** The first start downloads about 250 MB of packages, and the window now says so.
+- **`CoefflowInstaller.exe` no longer stops at changed files.** Opening a sample workflow used to be enough to block the next update. Now any of Coefflow's own files you have changed that an update replaces are listed, copied to a `backup` folder inside the Coefflow folder once you agree, and the update carries on.
+- **It shows versions**, such as *from v0.2.0 to v0.3.1*, and says when an update changes the packages, as the next start then takes longer.
+
+### If the update to v0.3 is refused
+
+The installer in your Coefflow folder is the old one until the update has gone through, so it can still stop with *Your local changes to the following files would be overwritten*. If it does, download the new [`CoefflowInstaller.exe`](https://github.com/GregorSpock/Coefflow/raw/main/CoefflowInstaller.exe) from GitHub and run that instead: it finds your copy and updates it.
+
 ## v0.3.0
 
 The biggest release so far: a new window, 20 new core modules, and a way to run workflows without the window.
 
 ### Before you update
 
-- **The Windows launchers have not been updated for this release.** `CoefflowInstaller.exe` and `Coefflow.exe` are the same files as in v0.2.0 and have not yet been tried against v0.3.0. If Coefflow doesn't start after updating with them, run it from source instead: `pip install -r requirements.txt`, then `python main.py` in the Coefflow folder (see [[Installing Coefflow]]), and please [report it](Reporting-Bugs).
 - **The packages changed.** The window is now drawn with Qt (PySide6) rather than pygame. `Coefflow.exe` installs the new packages the first time it runs after updating; from source, run `pip install -r requirements.txt` again.
 - **The window opens maximised** rather than full screen. **F11** or **Settings > Fullscreen** fills the screen.
 - **Modules are deleted with the Delete key** (or right-click > Delete), not by dragging them onto the toolbar.

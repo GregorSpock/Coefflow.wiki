@@ -8,8 +8,6 @@ Coefflow runs on Windows, macOS and Linux. It needs **Python 3.10 or newer**. Th
 | Windows, with a downloaded copy | [Coefflow.exe](#windows-coefflowexe) |
 | macOS or Linux, or you prefer the terminal | [Run from source](#run-from-source-any-system) |
 
-> **v0.3.0:** `CoefflowInstaller.exe` and `Coefflow.exe` have not been updated for this release and have not yet been tried against it. If Coefflow doesn't start after installing or updating with them, [run it from source](#run-from-source-any-system).
-
 ---
 
 ## Windows: installer (recommended)
@@ -22,7 +20,9 @@ Coefflow runs on Windows, macOS and Linux. It needs **Python 3.10 or newer**. Th
 4. On first set-up it offers a **desktop shortcut** and help pinning Coefflow to the taskbar.
 5. It then offers to start Coefflow.
 
-**To update**, run `CoefflowInstaller.exe` again (it's also in the Coefflow folder). It checks GitHub, lists what's new and updates your copy. Updates never overwrite your settings, workflows, outputs or the add-on packs you've added yourself. The packs that come with Coefflow are updated with it. If you've edited Coefflow's own files, it stops and explains rather than overwrite your changes.
+**To update**, run `CoefflowInstaller.exe` again (it's also in the Coefflow folder). It checks GitHub, says which version you have and which you would get, lists what's new and updates your copy. Updates never overwrite your settings, workflows, outputs or the add-on packs you've added yourself. The packs that come with Coefflow are updated with it.
+
+If you've changed any of Coefflow's own files that the update replaces, which opening a sample workflow is enough to do, it lists them and asks first. Your copies are then kept in a `backup` folder inside the Coefflow folder, named by date, and the update carries on. Changes you have committed with git yourself still stop it, with an explanation.
 
 **Downloaded a ZIP instead?** Run the installer from inside that folder and it offers to turn the copy into one that can be updated.
 
@@ -31,8 +31,8 @@ Coefflow runs on Windows, macOS and Linux. It needs **Python 3.10 or newer**. Th
 In a copy of Coefflow (from the installer, a clone or **Code > Download ZIP**), double-click **`Coefflow.exe`**. It:
 
 1. Finds a suitable Python (3.10 to 3.13). If there's none, it offers to install Python 3.13 for you. It doesn't use Python 3.14 yet: to run Coefflow on 3.14, [run it from source](#run-from-source-any-system).
-2. Installs the Python packages Coefflow uses the first time, and again whenever an update changes them. A window shows the download progress.
-3. Starts Coefflow.
+2. Installs the Python packages Coefflow uses the first time, and again whenever an update changes them. A window shows the download progress: the first time it is about 250 MB and can take a few minutes.
+3. Starts Coefflow. If the app closes as soon as it starts, it shows the error and what to try.
 
 After the first run, Coefflow is in the **Start menu**, so you can find it by searching from the taskbar.
 
@@ -109,6 +109,8 @@ Workflows saved under the legacy name (`.ectyx` files) still open and save as be
 | *Windows protected your PC* when opening `Coefflow.exe` or the installer | The files aren't code-signed, so Windows doesn't recognise them yet. Click **More info**, then **Run anyway** |
 | *No suitable Python* (`Coefflow.exe`) | Install Python 3.13 from python.org, ticking **Add python.exe to PATH**, then run Coefflow again. On Python 3.14, [run from source](#run-from-source-any-system) instead |
 | The app doesn't start after updating from v0.2 or earlier | The packages changed in v0.3.0. Run `Coefflow.exe` again so it installs them, or run `pip install -r requirements.txt` |
+| The installer stops with *Your local changes to the following files would be overwritten* | That is the installer from before v0.3.1. Download the new [`CoefflowInstaller.exe`](https://github.com/GregorSpock/Coefflow/raw/main/CoefflowInstaller.exe) and run that instead |
+| *Coefflow closed as soon as it started* | The message gives the error. Start Coefflow again first, as a package may have been half installed; then try the command it gives to install the packages afresh |
 | *Could not load the Qt platform plugin "xcb"* (Linux) | Install the libraries Qt needs: `sudo apt install libxcb-cursor0 libxkbcommon-x11-0` |
 | *Opening .sav files needs the pyreadstat package* or similar | Run `pip install -r requirements.txt` again, or install the package the message names |
 | Something else | See [[Reporting Bugs]] |

@@ -2,7 +2,7 @@
 
 Coefflow is a visual workflow tool for econometrics: you drop modules onto a canvas, wire their inputs and outputs together, and run the workflow to clean data, fit models and make tables and charts, without writing code.
 
-This wiki documents version **0.3.0**: the **core modules** that are always loaded, and the modules from **add-on packs**, the optional bundles you load from **Settings > Add-ons**.
+This wiki documents version **0.3.1**: the **core modules** that are always loaded, and the modules from **add-on packs**, the optional bundles you load from **Settings > Add-ons**.
 
 ## Start here
 
